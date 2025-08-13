@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Membership - Ansar Social Club</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Ansar Social Club</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="membership.html" class="active">Membership</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <h2>Membership</h2>
+    <p>Become a member and enjoy exclusive benefits, networking opportunities, and more!</p>
+    <form id="membershipForm">
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required><br>
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" required><br>
+      <label for="interests">Your Interests:</label><br>
+      <textarea id="interests" name="interests"></textarea><br>
+      <button type="submit">Join Now</button>
+      <div id="successMsg"></div>
+    </form>
+    <script src="form.js"></script>
+  </main>
+  <footer>
+    &copy; 2024 Model Social Club | All Rights Reserved.
+  </footer>
+</body>
+</html>

@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fafafa;
+  color: #222;
+}
+
+nav {
+  background: #004d80;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+nav .logo {
+  font-weight: bold;
+  font-size: 1.4em;
+  padding: 16px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+  background: #007acc;
+}
+
+.hero {
+  background: linear-gradient(120deg, #00b8d9, #004d80);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  margin: 0 0 15px;
+}
+
+.hero .cta-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: #fff;
+  color: #004d80;
+  font-weight: bold;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.hero .cta-btn:hover {
+  background: #004d80;
+  color: #fff;
+}
+
+main {
+  padding: 30px 24px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin-top: 8px;
+  color: #005c99;
+}
+
+.events-list {
+  padding-left: 0;
+}
+
+.events-list li {
+  list-style: none;
+  margin: 16px 0;
+  padding: 16px;
+  background: #f3f8fa;
+  border-radius: 5px;
+  border-left: 5px solid #00b8d9;
+}
+
+form {
+  background: #f3f8fa;
+  padding: 24px;
+  border-radius: 6px;
+  max-width: 400px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border-radius: 3px;
+  border: 1px solid #c9d6df;
+  font-size: 1em;
+  box-sizing: border-box;
+}
+
+button[type="submit"] {
+  background: #00b8d9;
+  color: #fff;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+button[type="submit"]:hover {
+  background: #004d80;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 18px 0;
+  background: #004d80;
+  color: #fff;
+  text-align: center;
+}
+
+#successMsg {
+  color: green;
+  margin-top: 12px;
+  min-height: 20px;
+}
